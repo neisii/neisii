@@ -40,7 +40,7 @@ goraeng(고랭) · @neisii<br>
 
 ### AI-DLC
 
-- [AI-DLC 실무 사례](https://neisii.github.io/ai-dlc-si-portfolio/) — 준공공 커머스 차세대 SI(2026.07–10). 역할 세션 7개와 규칙·스킬·도구 체계로 담당 34화면을 일정보다 한 달 앞서 구현
+- [AI-DLC 실무 사례](https://neisii.github.io/ai-dlc-si-portfolio/) — 준공공 커머스 차세대 SI(2026.07–10). 역할 세션 7개와 규칙·스킬·도구 체계를 스스로 세워 담당 34개 화면의 구현을 일정보다 한 달 앞당김
 - [git-deploy-extractor](https://github.com/neisii/git-deploy-extractor) — 커밋 이력에서 배포 대상 파일을 뽑아 망 분리 환경용 배포 묶음을 만드는 데스크톱 도구. 철수 뒤에도 프로젝트 팀이 사용 중(v0.9.1)
 - [ai-development-orchestrator](https://github.com/neisii/ai-development-orchestrator) — 여러 AI 에이전트의 대화를 사람이 승인·기록하는 오케스트레이터. Claude Code 기본 기능이 나오자 멈추고 차이를 비교했고, 그 통제 방식이 하네스 규칙이 됨
 - [gate3-trial](https://github.com/neisii/gate3-trial) — 공개판 하네스 출시 전 시험. 게이트웨이 세션 하나가 실무자 세션들에게 작업을 나눠 맡긴 진행 기록
