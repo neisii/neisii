@@ -1,4 +1,4 @@
-# Baek Ga-hui (백가희)
+# BAEK Gahui (백가희)
 goraeng(고랭) · @neisii<br>
 백엔드 엔지니어 9년 · AI-DLC
 
