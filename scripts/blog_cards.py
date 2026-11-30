@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Copyright 2026 Baek Ga-hui (neisii) - https://github.com/neisii/neisii
+# Copyright 2026 BAEK Gahui (neisii) - https://github.com/neisii/neisii
 # SPDX-License-Identifier: Apache-2.0
 """blog_cards.py — 블로그의 projects.json을 읽어 GitHub 프로필 README에 넣을 프로젝트 카드 SVG를 만든다.
 
