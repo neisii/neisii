@@ -24,7 +24,7 @@ goraeng(고랭) · @neisii<br>
 
 <!-- BLOG-CARDS:START -->
 <p>
-<a href="https://neisii.github.io/projects/harness-naroo/"><img src="./profile/blog/harness-naroo.svg" width="48%" alt="HARNESS NAROO — AI 에이전트의 결과가 전체와 맞물리는지 확인하기"></a>
+<a href="https://neisii.github.io/projects/harness-naroo/"><img src="./profile/blog/harness-naroo.svg" width="48%" alt="HARNESSNAROO — AI 에이전트의 결과가 전체와 맞물리는지 확인하기"></a>
 <a href="https://neisii.github.io/projects/marknaroo/"><img src="./profile/blog/marknaroo.svg" width="48%" alt="MARKNAROO — 마크다운을 바로 읽는 뷰어"></a>
 </p>
 
