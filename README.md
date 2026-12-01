@@ -12,7 +12,7 @@ goraeng(고랭) · @neisii<br>
 ## 🧭 핵심 역량
 
 - **자원 제약 속 안정 운영** — 베어메탈 환경에서 서킷 브레이커를 설계·도입해 트래픽 피크에 대응, 텔레그램 봇 알림(info·warning·error) 구현
-- **레거시 ActiveX의 웹 표준 전환** — 정부 부처 업무 시스템 No-ActiveX 대응, ActiveX 파일 컨트롤러를 혼자 분석해 Vanilla JS·HTML5 File API로 전환
+- **레거시 ActiveX의 웹 표준 전환** — 정부 부처 업무 시스템의 No-ActiveX 대응, ActiveX 파일 컨트롤러를 혼자 분석해 Vanilla JS·HTML5 File API로 전환
 - **AI-DLC** — 규칙·스킬·도구로 여러 AI 세션을 운영하고, 결과가 시스템 전체와 맞는지 확인
 - **서버리스 멀티 소스 집계** — Cloudflare Workers에서 세 provider를 병렬 호출해 가중 평균으로 집계, 장애·이상값이면 가중치를 다시 나눔
 
